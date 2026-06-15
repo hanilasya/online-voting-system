@@ -61,4 +61,5 @@ This project uses browser Local Storage for demonstration purposes. Votes are st
 
 ## Author
 
-Hanilasya Mittapalli
+Hanilasya
+Github-[hanilasya](https://github.com/hanilasya)
